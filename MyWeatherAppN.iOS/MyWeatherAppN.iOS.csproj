@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-ios</TargetFramework>
+    <SupportedOSPlatformVersion>13.0</SupportedOSPlatformVersion>
+    <Nullable>enable</Nullable>
+    <ProvisioningType>manual</ProvisioningType>
+    <CodesignProvision>VS: WildCard Development</CodesignProvision>
+    <CodesignKey>Apple Development: Created via API (F2SG848B57)</CodesignKey>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Controls.WebView" />
+    <PackageReference Include="Avalonia.iOS" />
+  </ItemGroup>
+  <ItemGroup>
+  <ProjectReference Include="..\MyWeatherAppN\MyWeatherAppN.csproj" />
+  </ItemGroup>
+
+<ItemGroup>
+    <AvaloniaUILicenseKey Include="avln_off_key:v1:AQAAAMEAAAAfiwgAAAAAAAADbY4xC8JADIVTdNFRkKqg4A9owW52EwUHcZM6SnoX5OhxV3NXS/+8SEVd2re88L6EvAAAXlP4aJhsk007TB63WesBAAzQNGMAWOITtTUKIxSCNDF6irTKGVmRC3dfGu+t8Wy1i88kFc67+ZXyTFG96LlALqStzaqLLkx0QI9HVjL8NymRBelIWOOspknJVlbCp2Q8ccnKUc+TEzW5RZbrLsoU+wr1b2NUObxT6mTxBp/oOF4lAQAAAAEAAI46IyluQTzoq8W8JLDzt/aWDeSaje9VkpQD+4yFyF9hR16IjPhd1e95/RJF4bd//AYWtRE8VXlNfHBJa4itDhVwE3XZw0iuXzczQBnV2ITzEM8GUidDrnW3DoMF9lyHvAKtejutIeyHYLFpGifii/yJFf9bP75BhlK0AY2y5dIcIkHVtbR/i5E8pg8D6fsaPIwzv2oScuNDrGdkyw6RJQhAC1pnc92farHCCOV5fkzxbMUcEnvxG2PgZ20GQBEPghd0QBHFnd8PQNebh6In3Z6HA0H5ccWS31vPuyvB6BmTzgHrzY86k0KxSqDitnEfr6mNrRdC2RwqnJWD0l/niuo=:AQAAAMcAAAAfiwgAAAAAAAADbY5Ba8JAEIVH9FToRZC0QgV/QIR6Mzex4EG8lXiUye6jDK676eym4p8XUayX5F3e8L4Z5vWI6DKiuwbzxfzzNgx/92837xFRn/35hYg++I9d8MI5GwMH5YTcSaWsgpgtH3S2Cj5pcHG2hRV+b+c7VKXgNO64YD3YcPKTNvpW4IsTr1Vs9mxSsxq43AQfg8Ow1mAbkwr4BK1VIjqebHCuAqudtlEpmhp2/xuvTeQfFNr4JEdcAUbyuwkpAQAAAAEAAAs5F21Jcbn5Pz0Vrj6OrTrLUGhiRsXSzYVZL9AnGqq7nwPn9ibclyV7dwV1KykH6WiBzTLyyL+Lg3gDBYLNXq4SZbwQgG6Bvj/HAftocaIHx6h3fDdUY3f4502D7vL2uPkDqpCmtss5W3JzPhSMQEers82rMTwaDslpgQSRsiqTR/sPWMdg5mCaudaZB4BNoadPty3sQQlS1wchnd45/4FfQQTS2BMWQh0nIeG89WVvouF4uw617pmw5LHgrOOSV79uL0v/Lpck5ucwZS7tTzfRXgZUYtPHffWucP1j0Fy7XSHjvUFVyOuqyEI5AHsnjs10Si1pXaMdIghouM3Kb8k=" />
+</ItemGroup>  
+</Project>

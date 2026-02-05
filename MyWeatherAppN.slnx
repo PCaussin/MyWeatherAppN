@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="MyWeatherAppN.Android/MyWeatherAppN.Android.csproj" />
+  <Project Path="MyWeatherAppN.Browser/MyWeatherAppN.Browser.csproj" />
+  <Project Path="MyWeatherAppN.Desktop/MyWeatherAppN.Desktop.csproj" />
+  <Project Path="MyWeatherAppN.iOS/MyWeatherAppN.iOS.csproj" />
+  <Project Path="MyWeatherAppN/MyWeatherAppN.csproj" />
+</Solution>
