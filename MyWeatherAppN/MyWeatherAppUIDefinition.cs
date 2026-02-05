@@ -104,19 +104,20 @@ namespace MyWeatherAppN
         static Thread resultThread;
         static string? code;
 
-        static readonly string redirect_uri = "https://pk-soft.fr";
+        static readonly string redirect_uri = "https://pk-soft.fr";     // any site can be used. This one just decodes the redirect URI
+                                                                        // displays the code reurned and stores it in the clipboard.
 
         private static void Connect()
         {
-            string target = "https://api.netatmo.com/oauth2/authorize?" +
+            string target = "https://api.netatmo.com/oauth2/authorize?" +       // other OAUTH2 compliant server can be used here, just change the URL and parameters as needed
             $"client_id={clientId}&redirect_uri={redirect_uri}" +
             "&scope=read_station&state=authorization_string_myweatherapp";
             var authOptions = new WebAuthenticatorOptions(
                 RequestUri: new Uri(target),
                 RedirectUri: new Uri(redirect_uri))
-            { PreferNativeWebDialog = true };
-            result = WebAuthenticationBroker.AuthenticateAsync(App.MainWindow, authOptions);
-            resultThread = new Thread(static () => WaitAuth());
+            { PreferNativeWebDialog = true };   // unneeded?
+            result = WebAuthenticationBroker.AuthenticateAsync(App.MainWindow, authOptions);    // App.MainWindow is the Avalonia top-level window (App.axaml.cs).
+            resultThread = new Thread(static () => WaitAuth()); // We need to wait for the authentication result without blocking the UI thread, hence we use a separate thread.
             resultThread.Start();
         }
 
